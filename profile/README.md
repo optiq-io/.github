@@ -1,17 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/optiq-io/.github/main/profile/optiq-wordmark-dark.svg">
-    <img alt="optiq" src="https://raw.githubusercontent.com/optiq-io/.github/main/profile/optiq-wordmark.svg" height="56">
-  </picture>
-</p>
-
-<br/>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/optiq-io/qbrix/main/asset/logo/svg/lockup-dark.svg">
-    <img alt="qbrix" src="https://raw.githubusercontent.com/optiq-io/qbrix/main/asset/logo/svg/lockup.svg" height="36">
-  </picture>
+  <img alt="optiq · qbrix" src="https://raw.githubusercontent.com/optiq-io/.github/main/profile/banner.svg" width="100%">
 </p>
 
 <p align="center"><strong>Ship every idea, let your product grow.</strong></p>
