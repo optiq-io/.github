@@ -1,81 +1,43 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/optiq-io/.github/main/profile/logo-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/optiq-io/.github/main/profile/logo-dark.png">
-    <img alt="optiq.io" src="https://raw.githubusercontent.com/optiq-io/.github/main/profile/logo-dark.png" width="128">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/optiq-io/.github/main/profile/optiq-wordmark-dark.svg">
+    <img alt="optiq" src="https://raw.githubusercontent.com/optiq-io/.github/main/profile/optiq-wordmark.svg" height="56">
   </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <strong>Intelligent optimization infrastructure for the modern web</strong>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/optiq-io/qbrix/main/asset/logo/svg/lockup-dark.svg">
+    <img alt="qbrix" src="https://raw.githubusercontent.com/optiq-io/qbrix/main/asset/logo/svg/lockup.svg" height="36">
+  </picture>
 </p>
 
+<p align="center"><strong>Ship every idea, let your product grow.</strong></p>
+
 <p align="center">
-  <a href="https://optiqio.com">Website</a> •
-  <a href="https://optiqio.com/products">Products</a> •
-  <a href="https://github.com/optiq-io/qbrix">Qbrix</a> •
-  <a href="https://github.com/optiq-io/qbrix/blob/main/CLAUDE.md">Documentation</a> •
-  <a href="https://optiqio.com/contact">Contact</a>
+  <a href="https://qbrix.io">qbrix.io</a> ·
+  <a href="https://qbrix.io/docs">Docs</a> ·
+  <a href="https://qbrix.io/docs/self-hosting">Self-host</a> ·
+  <a href="https://github.com/optiq-io/qbrix">GitHub</a>
 </p>
 
 ---
 
-## What we build
+We build **[qbrix](https://github.com/optiq-io/qbrix)**, an open-source, AI-native decision engine. You and your agents bring the ideas; qbrix runs them. It puts every version live, picks one for each person on every request, and keeps learning from what they do next, so your product changes as people do. There's no test to end and no winner to call.
 
-**optiq.io** develops open-source infrastructure for real-time decision optimization at scale. Our systems help engineering teams run intelligent experiments, optimize user experiences, and make data-driven decisions—without the complexity.
-
-### Qbrix
-
-Our flagship project is **[Qbrix](https://github.com/optiq-io/qbrix)**—a distributed multi-armed bandit system designed for production workloads.
-
-```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   proxysvc  │────▶│   motorsvc  │────▶│    Redis    │
-│   gateway   │     │  selection  │     │   params    │
-└─────────────┘     └─────────────┘     └──────▲──────┘
-       │                                       │
-       │            ┌─────────────┐            │
-       └───────────▶│  cortexsvc  │────────────┘
-        feedback    │  training   │   batch update
-                    └─────────────┘
-```
-
-**Key principles:**
-
-- **Hot path isolation** — Selection in microseconds, learning in the background
-- **Eventual consistency** — Redis-backed parameter propagation across instances
-- **Horizontal scale** — Stateless selection services, single-writer training
-- **Algorithm library** — Thompson Sampling, UCB, LinUCB, EXP3, and more
-
-<br/>
-
-## Our approach
-
-We believe optimization infrastructure should be:
-
-| | |
+| Repository | What it is |
 |---|---|
-| **Open** | MIT licensed, community-driven, no vendor lock-in |
-| **Observable** | Every decision traceable, every experiment auditable |
-| **Composable** | Clean APIs, gRPC-first, plays well with your stack |
-| **Production-ready** | Battle-tested patterns, Kubernetes-native deployment |
+| [qbrix](https://github.com/optiq-io/qbrix) | The engine, the console and the MCP server. Apache-2.0, runs on Docker Compose or Helm. |
+| [qbrix-python](https://github.com/optiq-io/qbrix-python) | The Python SDK: `pip install qbrix` |
+| [qbrix-js](https://github.com/optiq-io/qbrix-js) | The TypeScript SDK: `npm install @optiqio/qbrix` |
+| [qbrix-shop](https://github.com/optiq-io/qbrix-shop) | A demo shop that runs its choices through qbrix |
 
-<br/>
+**Built to work with your agents.** Connect Claude Code, Cursor or any MCP client with one line. Your agent proposes the options, creates the loop and opens the pull request that wires it in; you decide what it may do on its own.
 
-## Get involved
+**Open all the way down.** The version you host is the whole product, with no usage limits, seats or license key.
 
-We're building in the open and welcome contributions:
+Questions, bugs and ideas are welcome in [qbrix's issues](https://github.com/optiq-io/qbrix/issues).
 
-- Browse our [repositories](https://github.com/orgs/optiq-io/repositories)
-- Read the [Qbrix architecture guide](https://github.com/optiq-io/qbrix/blob/main/CLAUDE.md)
-- Open an issue or submit a PR
-
-<br/>
-
----
-
-<p align="center">
-  <sub>Building the future of adaptive systems</sub>
-</p>
+<p align="center"><sub>Made by Optiq B.V. in the Netherlands.</sub></p>
